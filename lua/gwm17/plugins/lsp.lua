@@ -47,8 +47,8 @@ return {
                 "clangd",
                 "cmake",
                 "lua_ls",
-                "pyright", -- For completion, hover, etc.
-                "ruff",    -- For linting, formatting, etc.
+                "ty",   -- For completion, type-checking, hover, etc.
+                "ruff", -- For linting, formatting, etc.
                 "bashls",
             },
             automatic_enable = true
